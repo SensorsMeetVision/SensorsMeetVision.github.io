@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- ======================================================================
+     SensorsMeetVision — series landing page.
+
+     This page always forwards to the CURRENT edition of the workshop.
+     Each edition keeps its own permanent URL, so old links never break:
+
+         2026 edition  ->  https://sensorsmeetvision.github.io/smv2026/
+
+     TO POINT AT A NEW EDITION, change the URL in the four marked places
+     below (meta refresh / canonical / script / visible link), and add the
+     previous edition to the "Past editions" list.
+     ====================================================================== -->
+
+<title>Sensors Meet Vision — Unconventional Image Sensors Meet Computer Vision</title>
+<meta name="description" content="Sensors Meet Vision (SMV): a workshop series on the co-design of unconventional image sensors and computer vision. Current edition: ACCV 2026 Workshop W09, 14 December 2026, Osaka, Japan.">
+
+<!-- (1) redirect -->
+<meta http-equiv="refresh" content="0; url=https://sensorsmeetvision.github.io/smv2026/">
+<!-- (2) canonical: tells search engines the current edition is the real page -->
+<link rel="canonical" href="https://sensorsmeetvision.github.io/smv2026/">
+
+<style>
+  :root { --ink:#10141c; --mute:#6b7688; --brand:#123a6b; --accent:#1f8fb0; }
+  * { box-sizing:border-box; }
+  html,body { height:100%; }
+  body {
+    margin:0; display:flex; align-items:center; justify-content:center;
+    padding:32px; text-align:center;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",
+                "Hiragino Sans","Noto Sans JP",Arial,sans-serif;
+    line-height:1.7; color:var(--ink);
+    background:linear-gradient(160deg,#0b2545 0%,#123a6b 55%,#16436f 100%);
+  }
+  .card {
+    background:#fff; border-radius:14px; padding:44px 36px;
+    max-width:560px; width:100%;
+    box-shadow:0 18px 50px rgba(0,0,0,.28);
+  }
+  .eyebrow {
+    font-size:.72rem; font-weight:700; letter-spacing:.18em;
+    text-transform:uppercase; color:var(--accent); margin:0 0 10px;
+  }
+  h1 { font-size:1.4rem; line-height:1.35; margin:0 0 6px; color:var(--brand); }
+  .sub { font-size:.95rem; color:var(--mute); margin:0 0 26px; }
+  .btn {
+    display:inline-block; background:var(--brand); color:#fff;
+    text-decoration:none; font-weight:600; font-size:.95rem;
+    padding:12px 24px; border-radius:8px;
+  }
+  .btn:hover { background:#0b2545; }
+  .hint { font-size:.85rem; color:var(--mute); margin:20px 0 0; }
+  .past { margin:26px 0 0; padding:18px 0 0; border-top:1px solid #e2e6ec;
+          font-size:.85rem; color:var(--mute); }
+  .past ul { list-style:none; margin:8px 0 0; padding:0; }
+  .past a { color:var(--brand); }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <p class="eyebrow">Sensors Meet Vision</p>
+  <h1>Unconventional Image Sensors<br>Meet Computer Vision</h1>
+  <p class="sub">ACCV 2026 Workshop W09 &middot; 14 December 2026 &middot; Osaka, Japan</p>
+
+  <!-- (3) visible fallback link, in case the redirect does not fire -->
+  <p><a class="btn" href="https://sensorsmeetvision.github.io/smv2026/">Continue to the 2026 workshop &#8594;</a></p>
+
+  <p class="hint">Redirecting automatically&hellip;</p>
+
+  <!-- Past editions: add a line here when a new edition takes over.
+  <div class="past">
+    Past editions
+    <ul>
+      <li><a href="https://sensorsmeetvision.github.io/smv2026/">SMV 2026 — ACCV 2026, Osaka</a></li>
+    </ul>
+  </div>
+  -->
+</div>
+
+<!-- (4) JS redirect: replace() keeps this page out of the back-button history -->
+<script>
+  location.replace("https://sensorsmeetvision.github.io/smv2026/");
+</script>
+
+</body>
+</html>
